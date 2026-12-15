@@ -15,4 +15,6 @@ napsy deploy
 
 Coming from Fly.io? `napsy import` turns a `fly.toml` into a `napsy.toml` and lists every setting it changed or dropped.
 
-**The code is not here yet.** We are getting it ready and will publish it in this organisation under the MIT licence. It is early software, so expect things to change.
+It is early software, free under the MIT licence. Read [what is not there yet](https://github.com/napsyhq/napsy#what-is-not-there-yet) before you run anything important on it.
+
+[Code](https://github.com/napsyhq/napsy) · [Website](https://napsy.se) · [Docs](https://napsy.se/docs/)
